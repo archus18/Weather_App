@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    height: 100vh;
+
+    background-image: url('default.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    backdrop-filter: blur(5px);
+    text-align: center;
+}
+
+#weather-card {
+    width: 80%;
+    max-width: 600px;
+    margin-top: 20px;
+    padding: 30px;
+    border-radius: 15px;
+
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    text-align: center;
+    font-size: 18px;
+    color: white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+#weather-card h2 {
+    font-size: 28px;
+    color: #fff;
+}
+
+#weather-card p {
+    font-size: 22px;
+    color: #f1f1f1;
+}
+
+#weather-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+#weather-form input,
+#weather-form button {
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+#weather-form button {
+    cursor: pointer;
+    background-color: rgba(255,255,255,0.3);
+    color: white;
+    transition: background 0.3s;
+}
+
+#weather-form button:hover {
+    background-color: rgba(255,255,255,0.5);
+}
